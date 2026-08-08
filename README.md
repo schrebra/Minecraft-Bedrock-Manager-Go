@@ -18,6 +18,8 @@ A modern, feature-rich desktop application built with .NET 8 and WPF designed to
   </tr>
 </table>
 
+- See my other repo to quickly and easily install Addons https://github.com/schrebra/Minecraft-Bedrock-Server-Addon-Manager
+
 ## 🌟 Features
 
 ### Dual Console Layout
